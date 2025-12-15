@@ -17,4 +17,4 @@ Pull requests automatically deploy to the [Bloodpoint Farming Embed Test](https:
 
 ### 3. Create test server and bot (complex)
 
-See creating your own test server and bot.
+To test changes from your local development environment, see [Creating your own test server and bot](https://github.com/Bloodpoint-Farming/bloodpoint-farming-embeds/wiki/Creating-your-own-test-server-and-bot).
