@@ -15,6 +15,6 @@ Copy-paste JSON into discohook to see a real-time preview of the changes.
 
 Pull requests automatically deploy to the [Bloodpoint Farming Embed Test](https://discord.gg/5PSfCFb8Th) server. You can push changes to your PR branch and verify them in the server.
 
-### 3. Create your own test server and bot (complex)
+### 3. Create your own test server and bot token (complex)
 
 To test changes from your local development environment, see [Creating your own test server and bot](https://github.com/Bloodpoint-Farming/bloodpoint-farming-embeds/wiki/Creating-your-own-test-server-and-bot).
