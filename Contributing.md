@@ -11,9 +11,9 @@ Make sure your changes look good using any of the following methods:
 ### Discohook (simple)
 Copy-paste JSON into discohook to see a real-time preview of the changes.
 
-### PR Test Server (simple)
+### PR Test Server
 
-Pull requests automatically deploy to the [Bloodpoint Farming Embed Test](https://discord.gg/5PSfCFb8Th) server. You can push changes to your PR branch and verify them in the server.
+Ask a maintainer to [publish](https://github.com/Bloodpoint-Farming/bloodpoint-farming-embeds/actions/workflows/sync-embeds.yml) your pull request to the [Bloodpoint Farming Embed Test](https://discord.gg/5PSfCFb8Th) server before merging to verify the changes.
 
 ### Create your own test server and bot token (complex)
 
