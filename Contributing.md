@@ -1,7 +1,7 @@
 ## Contributing
 
 1. Fork the repo
-2. Edit the files in [channels](channels)
+2. Edit the files in [channels](https://github.com/Bloodpoint-Farming/bloodpoint-farming-embeds/tree/main/channels/)
 3. Create a Pull Request
 
 ## Previewing Changes
