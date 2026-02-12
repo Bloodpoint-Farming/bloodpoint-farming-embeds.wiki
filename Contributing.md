@@ -8,13 +8,10 @@
 
 Make sure your changes look good using any of the following methods:
 
-### Discohook (simple)
-Copy-paste JSON into discohook to see a real-time preview of the changes.
-
-### PR Test Server
-
-Ask a maintainer to [publish](https://github.com/Bloodpoint-Farming/bloodpoint-farming-embeds/actions/workflows/sync-embeds.yml) your pull request to the [Bloodpoint Farming Embed Test](https://discord.gg/5PSfCFb8Th) server before merging to verify the changes.
-
-### Create your own test server and bot token (complex)
+### Option 1: Create your own test server and bot token
 
 To test changes from your local development environment, see [Creating your own test server and bot](https://github.com/Bloodpoint-Farming/bloodpoint-farming-embeds/wiki/Creating-your-own-test-server-and-bot).
+
+### Option 2: PR Test Server
+
+Ask a maintainer to [publish](https://github.com/Bloodpoint-Farming/bloodpoint-farming-embeds/actions/workflows/sync-embeds.yml) your pull request to the [Bloodpoint Farming Embed Test](https://discord.gg/5PSfCFb8Th) server before merging to verify the changes.
